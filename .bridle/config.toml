@@ -70,3 +70,8 @@ handover_tokens   = "200k"    # "hand over now"; starts the deadline below
 handover_deadline = "30m"     # then the daemon stops the session and relaunches it
 max_uptime        = "12h"     # a plan-a-handover at this age, whatever the size
 waiter_grace      = "15m"     # no wait-for-wake running this long tells the human
+
+# Context steps for the aide and advisor sessions (the human, 2026-12-23): notice; hand over and
+# restart; past due; forced restart. bridle v0.8.5 reads this per project only.
+[sessions]
+warn = ["200k", "250k", "275k", "300k"]
